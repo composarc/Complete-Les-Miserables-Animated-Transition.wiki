@@ -38,3 +38,10 @@ Wednesday A.D. 827 April 17 22:04:16.0 2023226.419630
 
 [<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/d895e878-57b4-4fa3-b1c1-88729ea4e48d" />
 ](https://aa.usno.navy.mil/data/JulianDate)
+
+
+[<img width="512" height="708" alt="image" src="https://github.com/user-attachments/assets/e59a9875-55e4-4344-887d-400d76dca472" />
+](https://aa.usno.navy.mil/data/JulianDate)
+
+
+
