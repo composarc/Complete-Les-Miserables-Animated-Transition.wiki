@@ -10,7 +10,7 @@ https://composarc.github.io/Complete-Les-Miserables-Animated-Transition/
 
 Vet ni vad?! vad fyy jag vet om de ... när jag fyll som till och med mitt familjens son, rehabiliterad ... Som ni vet i Georgien var storstes genocid inom Vetenskap och tills idag jag kikkar på G.A.N. modifjerrad eller genererad filmer uttan skoddisar 📼 då kommer strimming utifrån jorden 🌏 ... och det genocid jäll doktorer, alltsåå ARTZ ... och frauenartzer var i första rader ... jag ska gå på fritt luft ... altså i kort mitt eget byn var skrifftstellare och jag gissar vem han/hon var, men jag hoppar till menningen att han visat upp STYVMORinstitutet, och att det var globalt sake, för det har jag ochså beviset, men jag vill säga tills lutet om mitt hobby om NAMNETSUNIVERSALITET oavsett är det långt eller kort ...                                                                             
 
-biss 💃 dann (damm :)
+biss 💃 danns (damms :)
 
 <html>
 <body>
