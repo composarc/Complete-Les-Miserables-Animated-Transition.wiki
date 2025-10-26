@@ -1,5 +1,7 @@
 [Welcome to the Complete-Les-Miserables-Animated-Transition wiki!](https://github.com/composarc/Complete-Les-Miserables-Animated-Transition/wiki/Home/)
 
+long way to achive h²o generation by 
+
 My hobby is (on Swedish): att finjustera redigerad bearbetning av namn inom genetysktidens gap ... som ni vet, eller just har ej läst mina funderingar angående tid, vilket är ej bara ord Tid, men just korsningen av olika vektorer som så kallad "temperatur".
 
 erst jag beskriver värför temperatürr. när vi kikkar på olika planeter, egzo eller just moonar och olika sol systemer, där ska finnas etwa universellt nivån, typ temPÄRÅTuRyska skallor närmare ... y.k.w.i.m.?* 
